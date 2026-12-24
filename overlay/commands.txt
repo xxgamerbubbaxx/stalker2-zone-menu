@@ -1,0 +1,158 @@
+# Zone Menu commands. Save, then restart Zone Menu.
+#
+#   [Section] or [Section/Subsection]
+#   Label | console command
+#   Label | command with {} | 1, 5, 10        Left/Right picks what replaces {}
+#   Label | command with {} | ON=true, OFF=false   shows ON/OFF, sends true/false
+#   !Label | command                          asks for Enter twice
+
+[Player]
+God mode | XSetGodMode {} | ON=true, OFF=false
+Noclip | XSetNoClipGSC {} | ON=true 2000, FAST=true 6000, OFF=false
+Add money | XAddMoneyToPlayer {} | 1000, 10000, 50000, 100000, 1000000
+
+[Items/Medical]
+Medkit | XCreateItemInInventoryByID Medkit 0 {} 1 | 1, 5, 10, 25
+ArmyMedkit | XCreateItemInInventoryByID ArmyMedkit 0 {} 1 | 1, 5, 10, 25
+ScientificMedkit | XCreateItemInInventoryByID ScientificMedkit 0 {} 1 | 1, 5, 10, 25
+Bandage | XCreateItemInInventoryByID Bandage 0 {} 1 | 1, 5, 10, 25
+Antirad | XCreateItemInInventoryByID Antirad 0 {} 1 | 1, 5, 10, 25
+PSYBlocker | XCreateItemInInventoryByID PSYBlocker 0 {} 1 | 1, 5, 10, 25
+Hercules | XCreateItemInInventoryByID Hercules 0 {} 1 | 1, 5, 10, 25
+
+[Items/Food and drink]
+Bread | XCreateItemInInventoryByID Bread 0 {} 1 | 1, 5, 10, 25
+CannedFood | XCreateItemInInventoryByID CannedFood 0 {} 1 | 1, 5, 10, 25
+Sausage | XCreateItemInInventoryByID Sausage 0 {} 1 | 1, 5, 10, 25
+Water | XCreateItemInInventoryByID Water 0 {} 1 | 1, 5, 10, 25
+Milk | XCreateItemInInventoryByID Milk 0 {} 1 | 1, 5, 10, 25
+
+[Items/Ammo]
+A918D | XCreateItemInInventoryByID A918D 0 {} 1 | 30, 60, 120, 300, 1
+A918A | XCreateItemInInventoryByID A918A 0 {} 1 | 30, 60, 120, 300, 1
+A919D | XCreateItemInInventoryByID A919D 0 {} 1 | 30, 60, 120, 300, 1
+A919A | XCreateItemInInventoryByID A919A 0 {} 1 | 30, 60, 120, 300, 1
+A045D | XCreateItemInInventoryByID A045D 0 {} 1 | 30, 60, 120, 300, 1
+A045A | XCreateItemInInventoryByID A045A 0 {} 1 | 30, 60, 120, 300, 1
+A545D | XCreateItemInInventoryByID A545D 0 {} 1 | 30, 60, 120, 300, 1
+A545A | XCreateItemInInventoryByID A545A 0 {} 1 | 30, 60, 120, 300, 1
+A545E | XCreateItemInInventoryByID A545E 0 {} 1 | 30, 60, 120, 300, 1
+A762D | XCreateItemInInventoryByID A762D 0 {} 1 | 30, 60, 120, 300, 1
+A762A | XCreateItemInInventoryByID A762A 0 {} 1 | 30, 60, 120, 300, 1
+A762NATOD | XCreateItemInInventoryByID A762NATOD 0 {} 1 | 30, 60, 120, 300, 1
+A762NATOA | XCreateItemInInventoryByID A762NATOA 0 {} 1 | 30, 60, 120, 300, 1
+A762NATOS | XCreateItemInInventoryByID A762NATOS 0 {} 1 | 30, 60, 120, 300, 1
+A012D | XCreateItemInInventoryByID A012D 0 {} 1 | 30, 60, 120, 300, 1
+A012A | XCreateItemInInventoryByID A012A 0 {} 1 | 30, 60, 120, 300, 1
+A012S | XCreateItemInInventoryByID A012S 0 {} 1 | 30, 60, 120, 300, 1
+AVOG | XCreateItemInInventoryByID AVOG 0 {} 1 | 30, 60, 120, 300, 1
+
+[Items/Grenades]
+GrenadeRGD5 | XCreateItemInInventoryByID GrenadeRGD5 0 {} 1 | 1, 5, 10
+GrenadeF1 | XCreateItemInInventoryByID GrenadeF1 0 {} 1 | 1, 5, 10
+
+[Items/Weapons]
+GunAK74_ST | XCreateItemInInventoryByID GunAK74_ST 0 {} 1 | 1
+GunM16_ST | XCreateItemInInventoryByID GunM16_ST 0 {} 1 | 1
+Gun_Combatant_AR | XCreateItemInInventoryByID Gun_Combatant_AR 0 {} 1 | 1
+Gun_Novator_AR | XCreateItemInInventoryByID Gun_Novator_AR 0 {} 1 | 1
+GunPM_HG | XCreateItemInInventoryByID GunPM_HG 0 {} 1 | 1
+GunAPB_HG | XCreateItemInInventoryByID GunAPB_HG 0 {} 1 | 1
+GunRhino_HG | XCreateItemInInventoryByID GunRhino_HG 0 {} 1 | 1
+GunM10_HG | XCreateItemInInventoryByID GunM10_HG 0 {} 1 | 1
+Gun_ProjectY_HG | XCreateItemInInventoryByID Gun_ProjectY_HG 0 {} 1 | 1
+Gun_Deadeye_HG | XCreateItemInInventoryByID Gun_Deadeye_HG 0 {} 1 | 1
+GunViper_PP | XCreateItemInInventoryByID GunViper_PP 0 {} 1 | 1
+GunIntegral_PP | XCreateItemInInventoryByID GunIntegral_PP 0 {} 1 | 1
+GunZubr_PP | XCreateItemInInventoryByID GunZubr_PP 0 {} 1 | 1
+GunBucket_PP | XCreateItemInInventoryByID GunBucket_PP 0 {} 1 | 1
+Gun_Silence_SMG | XCreateItemInInventoryByID Gun_Silence_SMG 0 {} 1 | 1
+GunObrez_SG | XCreateItemInInventoryByID GunObrez_SG 0 {} 1 | 1
+GunSPSA_SG | XCreateItemInInventoryByID GunSPSA_SG 0 {} 1 | 1
+Gun_Margach_SG | XCreateItemInInventoryByID Gun_Margach_SG 0 {} 1 | 1
+GunSVU_SP | XCreateItemInInventoryByID GunSVU_SP 0 {} 1 | 1
+GunGauss_SP | XCreateItemInInventoryByID GunGauss_SP 0 {} 1 | 1
+GunRpg7_GL | XCreateItemInInventoryByID GunRpg7_GL 0 {} 1 | 1
+
+[Items/Armor]
+Jacket_Bandit_Armor | XCreateItemInInventoryByID Jacket_Bandit_Armor 0 {} 1 | 1
+Newbee_Neutral_Armor | XCreateItemInInventoryByID Newbee_Neutral_Armor 0 {} 1 | 1
+Jemmy_Neutral_Armor | XCreateItemInInventoryByID Jemmy_Neutral_Armor 0 {} 1 | 1
+Zorya_Tourist_Armor | XCreateItemInInventoryByID Zorya_Tourist_Armor 0 {} 1 | 1
+UltraLight_Mercenaries_Armor | XCreateItemInInventoryByID UltraLight_Mercenaries_Armor 0 {} 1 | 1
+SEVA_Neutral_Armor | XCreateItemInInventoryByID SEVA_Neutral_Armor 0 {} 1 | 1
+SEVA_Monolith_Armor | XCreateItemInInventoryByID SEVA_Monolith_Armor 0 {} 1 | 1
+SEVA_Spark_Armor | XCreateItemInInventoryByID SEVA_Spark_Armor 0 {} 1 | 1
+Battle_Dolg_End_Armor | XCreateItemInInventoryByID Battle_Dolg_End_Armor 0 {} 1 | 1
+HeavyAnomaly_SIRCA_Armor | XCreateItemInInventoryByID HeavyAnomaly_SIRCA_Armor 0 {} 1 | 1
+Exoskeleton_Neutral_Armor | XCreateItemInInventoryByID Exoskeleton_Neutral_Armor 0 {} 1 | 1
+HeavyExoskeleton_Varta_Armor | XCreateItemInInventoryByID HeavyExoskeleton_Varta_Armor 0 {} 1 | 1
+
+[Items/Artifacts]
+EArtifactFlash | XCreateItemInInventoryByID EArtifactFlash 0 {} 1 | 1
+EArtifactSoul | XCreateItemInInventoryByID EArtifactSoul 0 {} 1 | 1
+EArtifactBattery | XCreateItemInInventoryByID EArtifactBattery 0 {} 1 | 1
+EArtifactMoonlight | XCreateItemInInventoryByID EArtifactMoonlight 0 {} 1 | 1
+EArtifactSnowflake | XCreateItemInInventoryByID EArtifactSnowflake 0 {} 1 | 1
+EArtifactDummy | XCreateItemInInventoryByID EArtifactDummy 0 {} 1 | 1
+EArtifactJellyFish | XCreateItemInInventoryByID EArtifactJellyFish 0 {} 1 | 1
+FArtifactCrystal | XCreateItemInInventoryByID FArtifactCrystal 0 {} 1 | 1
+FArtifactMomsBeads | XCreateItemInInventoryByID FArtifactMomsBeads 0 {} 1 | 1
+FArtifactFireBall | XCreateItemInInventoryByID FArtifactFireBall 0 {} 1 | 1
+GArtifactNightStar | XCreateItemInInventoryByID GArtifactNightStar 0 {} 1 | 1
+GArtifactGoldFish | XCreateItemInInventoryByID GArtifactGoldFish 0 {} 1 | 1
+GArtifactCompass | XCreateItemInInventoryByID GArtifactCompass 0 {} 1 | 1
+GArtifactSpring | XCreateItemInInventoryByID GArtifactSpring 0 {} 1 | 1
+GArtifactWrenched | XCreateItemInInventoryByID GArtifactWrenched 0 {} 1 | 1
+GArtifactBloodStone | XCreateItemInInventoryByID GArtifactBloodStone 0 {} 1 | 1
+CArtifactCrystalThorn | XCreateItemInInventoryByID CArtifactCrystalThorn 0 {} 1 | 1
+CArtifactKolobok | XCreateItemInInventoryByID CArtifactKolobok 0 {} 1 | 1
+CArtifactBubble | XCreateItemInInventoryByID CArtifactBubble 0 {} 1 | 1
+CArtifactSlug | XCreateItemInInventoryByID CArtifactSlug 0 {} 1 | 1
+AArtifactWeirdBolt | XCreateItemInInventoryByID AArtifactWeirdBolt 0 {} 1 | 1
+AArtifactWeirdBall | XCreateItemInInventoryByID AArtifactWeirdBall 0 {} 1 | 1
+AArtifactWeirdFlower | XCreateItemInInventoryByID AArtifactWeirdFlower 0 {} 1 | 1
+AArtifactWeirdKettle | XCreateItemInInventoryByID AArtifactWeirdKettle 0 {} 1 | 1
+
+[Items/Detectors]
+Echo | XCreateItemInInventoryByID Echo 0 {} 1 | 1
+Bear | XCreateItemInInventoryByID Bear 0 {} 1 | 1
+Veles | XCreateItemInInventoryByID Veles 0 {} 1 | 1
+Gilka | XCreateItemInInventoryByID Gilka 0 {} 1 | 1
+
+[World]
+Set hour | XSetWeatherTime {} 0 0 | 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+!Start emission | XStartEmission
+Stop emission | XStopEmission
+!Kill all NPCs | XKillThemAll
+
+[World/Weather (instant)]
+Clearly | XForceWeather Clearly
+Cloudy | XForceWeather Cloudy
+Fogy | XForceWeather Fogy
+Stormy | XForceWeather Stormy
+LightRainy | XForceWeather LightRainy
+Rainy | XForceWeather Rainy
+Thundery | XForceWeather Thundery
+CalmBeforeEmission | XForceWeather CalmBeforeEmission
+
+[World/Weather (gradual)]
+Clearly | XSwitchToWeather Clearly
+Cloudy | XSwitchToWeather Cloudy
+Fogy | XSwitchToWeather Fogy
+Stormy | XSwitchToWeather Stormy
+LightRainy | XSwitchToWeather LightRainy
+Rainy | XSwitchToWeather Rainy
+Thundery | XSwitchToWeather Thundery
+CalmBeforeEmission | XSwitchToWeather CalmBeforeEmission
+
+[Teleport]
+Zalissya | XTeleportTo 404030 546800 650
+Rostok | XTeleportTo 317400 415600 350
+Newbie Village | XTeleportTo 447000 653350 -2700
+Garbage | XTeleportTo 421200 411620 2150
+Cement Factory | XTeleportTo 492050 372900 2200
+
+[Custom]
+Add all notes | XAddAllNotes
+
