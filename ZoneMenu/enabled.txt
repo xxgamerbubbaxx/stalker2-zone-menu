@@ -1,1 +1,0 @@
-Keep this file. UE4SS loads the mod because it exists.
